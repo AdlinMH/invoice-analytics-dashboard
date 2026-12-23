@@ -2,6 +2,8 @@
 
 A dashboard that shows which invoices, projects and budget codes are paid or still open. Built with Next.js, TypeScript and D3.js.
 
+**Live demo:** https://invoice-analytics-dashboard-nine.vercel.app
+
 All data is fictional. It is created by `scripts/generate-sample-data.mjs`.
 
 ## Features
